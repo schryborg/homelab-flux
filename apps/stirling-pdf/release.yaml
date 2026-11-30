@@ -20,6 +20,9 @@ spec:
         name: stirling-pdf
         namespace: flux-system
   values:
+    envs:
+      - name: SECURITY_ENABLELOGIN
+        value: "false"
     resources:
       requests:
         cpu: 500m
